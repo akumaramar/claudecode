@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Create a new experiment from the template: ./scripts/new <name>
+set -euo pipefail
+
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+name="${1:-}"
+
+if [[ $# -ne 1 || ! "$name" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]; then
+  echo "usage: ./scripts/new <name>   (lowercase words joined by hyphens, e.g. my-idea)" >&2
+  exit 1
+fi
+
+today="$(date +%F)"
+dir="experiments/$today-$name"
+if [[ -e "$root/$dir" ]]; then
+  echo "error: $dir already exists" >&2
+  exit 1
+fi
+
+cp -R "$root/template" "$root/$dir"
+sed -e "s/{{NAME}}/$name/" -e "s/{{DATE}}/$today/" \
+  "$root/template/README.md" > "$root/$dir/README.md"
+echo "$dir"
