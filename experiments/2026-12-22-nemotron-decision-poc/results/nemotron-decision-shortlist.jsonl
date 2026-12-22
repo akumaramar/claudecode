@@ -47,3 +47,7 @@
 {"i": 46, "label": "apple_pay_or_google_pay", "pred": "apple_pay_or_google_pay", "prob": 0.9990428363028188, "ms": 9158.3, "usage": {"input_tokens": 304, "output_tokens": 0}}
 {"i": 47, "label": "card_payment_wrong_exchange_rate", "pred": "card_payment_wrong_exchange_rate", "prob": 0.9983407132685782, "ms": 9531.4, "usage": {"input_tokens": 304, "output_tokens": 0}}
 {"i": 48, "label": "request_refund", "pred": "request_refund", "prob": 0.9979460656853762, "ms": 9865.2, "usage": {"input_tokens": 317, "output_tokens": 0}}
+{"i": 49, "label": "declined_cash_withdrawal", "pred": "declined_cash_withdrawal", "prob": 0.9990915283845386, "ms": 10770.8, "usage": {"input_tokens": 321, "output_tokens": 0}}
+{"i": 50, "label": "beneficiary_not_allowed", "pred": "beneficiary_not_allowed", "prob": 0.9977032494164647, "ms": 9679.2, "usage": {"input_tokens": 317, "output_tokens": 0}}
+{"i": 51, "label": "terminate_account", "pred": "terminate_account", "prob": 0.9983151139361319, "ms": 9167.8, "usage": {"input_tokens": 315, "output_tokens": 0}}
+{"i": 52, "label": "receiving_money", "pred": "receiving_money", "prob": 0.9984232202709101, "ms": 9829.3, "usage": {"input_tokens": 296, "output_tokens": 0}}
