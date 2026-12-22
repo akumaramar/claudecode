@@ -38,6 +38,6 @@ run time, before any accuracy results from the full run were seen.
 ## Findings
 
 - TF-IDF with logistic regression: 94 of 100 correct, median 2.61 ms (`baseline_tfidf.log`).
-- Nemotron 3.5 Decision against Ministral 3 8B: run in progress, no results yet.
+- Nemotron 3.5 Decision against Ministral 3 8B: run in progress. Files in `results/` are partial snapshots until this line changes.
 
 Full write-up: [evaluation report](https://claude.ai/artifact/683GGSb3HfEozWSWkTEcfS) (private link).
