@@ -19,8 +19,18 @@ python3 prepare.py DATA
 uv run --no-project --with-requirements requirements.txt python baseline_tfidf.py DATA
 ```
 
-`run.py` queries a llama.cpp server (build b13263 or later) and `report.py` summarises
-the results. Neither has been used against a model yet.
+For the model comparison (llama.cpp build b13598), put the Q4_K_M files of Nemotron 3.5
+Decision (dbirks) and Ministral 3 8B Instruct (mistralai) in one folder as
+`nemotron.gguf` and `ministral.gguf`, then:
+
+```sh
+uv run --no-project --with-requirements requirements.txt python prepare_shortlist.py DATA
+./run_all.sh LLAMA_SERVER MODEL_DIR   # over an hour on 4 CPU cores
+python3 report.py
+```
+
+The main test uses the 10 most confusable options per query. It was cut from 77 for
+run time, before any accuracy results from the full run were seen.
 
 `banking_items.jsonl` and `banking_labels.json` come from Banking77 by PolyAI (CC BY 4.0).
 `guard_items.jsonl` was written for this test.
@@ -28,6 +38,6 @@ the results. Neither has been used against a model yet.
 ## Findings
 
 - TF-IDF with logistic regression: 94 of 100 correct, median 2.61 ms (`baseline_tfidf.log`).
-- Nemotron 3.5 Decision: not run yet. The weights download from us.aws.cdn.hf.co.
+- Nemotron 3.5 Decision against Ministral 3 8B: run in progress, no results yet.
 
 Full write-up: [evaluation report](https://claude.ai/artifact/683GGSb3HfEozWSWkTEcfS) (private link).
