@@ -58,3 +58,11 @@
 {"i": 57, "label": "atm_support", "pred": "atm_support", "prob": 0.9975541320425094, "ms": 9095.1, "usage": {"input_tokens": 296, "output_tokens": 0}}
 {"i": 58, "label": "declined_cash_withdrawal", "pred": "declined_cash_withdrawal", "prob": 0.99882650626506, "ms": 11159.0, "usage": {"input_tokens": 323, "output_tokens": 0}}
 {"i": 59, "label": "cancel_transfer", "pred": "cancel_transfer", "prob": 0.9812374269419516, "ms": 9203.0, "usage": {"input_tokens": 303, "output_tokens": 0}}
+{"i": 60, "label": "cash_withdrawal_charge", "pred": "cash_withdrawal_charge", "prob": 0.999184997799814, "ms": 9887.3, "usage": {"input_tokens": 317, "output_tokens": 0}}
+{"i": 61, "label": "transfer_timing", "pred": "transfer_timing", "prob": 0.8845531177678656, "ms": 9498.2, "usage": {"input_tokens": 299, "output_tokens": 0}}
+{"i": 62, "label": "exchange_via_app", "pred": "exchange_via_app", "prob": 0.9993079185254334, "ms": 9663.9, "usage": {"input_tokens": 308, "output_tokens": 0}}
+{"i": 63, "label": "disposable_card_limits", "pred": "disposable_card_limits", "prob": 0.9985224826353698, "ms": 9382.3, "usage": {"input_tokens": 298, "output_tokens": 0}}
+{"i": 64, "label": "declined_cash_withdrawal", "pred": "declined_cash_withdrawal", "prob": 0.9990628978804571, "ms": 9766.1, "usage": {"input_tokens": 313, "output_tokens": 0}}
+{"i": 65, "label": "transfer_timing", "pred": "transfer_timing", "prob": 0.9975706950390029, "ms": 9423.6, "usage": {"input_tokens": 304, "output_tokens": 0}}
+{"i": 66, "label": "top_up_limits", "pred": "top_up_limits", "prob": 0.9984444632643028, "ms": 8909.9, "usage": {"input_tokens": 309, "output_tokens": 0}}
+{"i": 67, "label": "order_physical_card", "pred": "country_support", "prob": 0.649939133446632, "ms": 9207.4, "usage": {"input_tokens": 292, "output_tokens": 0}}
