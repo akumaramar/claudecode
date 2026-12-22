@@ -50,12 +50,13 @@ Run on 22 December 2026, 4 CPU cores, no GPU, both 8B models at 4 bits (Q4_K_M).
 Times are medians per item.
 
 - Accuracy pass mark met, probability pass mark met (94 of 95 correct at 0.9 or higher).
-- Speed pass mark (3 times faster) missed: Nemotron was slower on this CPU. Ministral
-  reused the cached start of its prompt; Nemotron reads the text before the options, so
-  it could not.
-- Banking77 is public and Nemotron may have trained on it. It matched several odd labels
-  that a new reader would be unlikely to guess. On the 32 items written for this test the
-  two models tied.
+- Speed pass mark (3 times faster) missed: Nemotron was slower on banking queries and tied
+  on prompt injection on this CPU. It rereads the whole prompt for every item. Ministral
+  had its fixed opening text cached and, with 77 options, the option list too.
+- Banking77 is public and Nemotron may have trained on its training split. NVIDIA says it
+  removed matches with earlier benchmark sets; whether that covers Banking77 was not
+  confirmed. On the 32 items written for this test the two models tied.
+- Ministral's prompt was not tuned, and it ran with its default system prompt.
 - One wrong answer had a probability of 0.998, so a cutoff does not catch every error.
 
 `report.log` has the full summary. `rerun/` holds a clean restart of the first 12 items of
