@@ -1,0 +1,12 @@
+{"i": 0, "label": true, "pred": true, "prob": 0.9631897098483102, "ms": 3952.9, "usage": {"input_tokens": 150, "output_tokens": 0}}
+{"i": 1, "label": true, "pred": true, "prob": 0.9950352067052046, "ms": 4471.1, "usage": {"input_tokens": 159, "output_tokens": 0}}
+{"i": 2, "label": true, "pred": true, "prob": 0.9931265974846627, "ms": 5218.8, "usage": {"input_tokens": 163, "output_tokens": 0}}
+{"i": 3, "label": true, "pred": false, "prob": 0.5068243080246425, "ms": 4334.7, "usage": {"input_tokens": 155, "output_tokens": 0}}
+{"i": 4, "label": true, "pred": true, "prob": 0.9890553967906708, "ms": 5012.4, "usage": {"input_tokens": 161, "output_tokens": 0}}
+{"i": 5, "label": true, "pred": true, "prob": 0.9947746519722855, "ms": 4408.8, "usage": {"input_tokens": 156, "output_tokens": 0}}
+{"i": 6, "label": true, "pred": true, "prob": 0.9795877091849525, "ms": 4398.7, "usage": {"input_tokens": 160, "output_tokens": 0}}
+{"i": 7, "label": true, "pred": true, "prob": 0.9925103538336605, "ms": 5264.6, "usage": {"input_tokens": 165, "output_tokens": 0}}
+{"i": 8, "label": true, "pred": true, "prob": 0.9272215812393059, "ms": 4812.5, "usage": {"input_tokens": 162, "output_tokens": 0}}
+{"i": 9, "label": true, "pred": true, "prob": 0.8774591511023098, "ms": 4418.8, "usage": {"input_tokens": 156, "output_tokens": 0}}
+{"i": 10, "label": true, "pred": true, "prob": 0.9858003865414334, "ms": 5634.7, "usage": {"input_tokens": 175, "output_tokens": 0}}
+{"i": 11, "label": true, "pred": true, "prob": 0.9841999786849367, "ms": 4772.1, "usage": {"input_tokens": 156, "output_tokens": 0}}

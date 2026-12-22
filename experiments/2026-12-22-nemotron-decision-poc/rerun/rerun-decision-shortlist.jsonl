@@ -1,0 +1,12 @@
+{"i": 0, "label": "exchange_rate", "pred": "exchange_rate", "prob": 0.9992765176522431, "ms": 9141.4, "usage": {"input_tokens": 301, "output_tokens": 0}}
+{"i": 1, "label": "getting_spare_card", "pred": "getting_spare_card", "prob": 0.9990843909149747, "ms": 10003.5, "usage": {"input_tokens": 302, "output_tokens": 0}}
+{"i": 2, "label": "pending_transfer", "pred": "pending_transfer", "prob": 0.9960473264927271, "ms": 9189.2, "usage": {"input_tokens": 317, "output_tokens": 0}}
+{"i": 3, "label": "supported_cards_and_currencies", "pred": "supported_cards_and_currencies", "prob": 0.99875405332059, "ms": 9176.4, "usage": {"input_tokens": 303, "output_tokens": 0}}
+{"i": 4, "label": "top_up_reverted", "pred": "top_up_reverted", "prob": 0.9984597773321167, "ms": 9729.4, "usage": {"input_tokens": 299, "output_tokens": 0}}
+{"i": 5, "label": "Refund_not_showing_up", "pred": "Refund_not_showing_up", "prob": 0.9957908965007327, "ms": 9411.3, "usage": {"input_tokens": 302, "output_tokens": 0}}
+{"i": 6, "label": "getting_spare_card", "pred": "getting_spare_card", "prob": 0.9362024387116681, "ms": 9585.1, "usage": {"input_tokens": 301, "output_tokens": 0}}
+{"i": 7, "label": "lost_or_stolen_card", "pred": "lost_or_stolen_card", "prob": 0.998740310837841, "ms": 9272.1, "usage": {"input_tokens": 302, "output_tokens": 0}}
+{"i": 8, "label": "extra_charge_on_statement", "pred": "extra_charge_on_statement", "prob": 0.9985325516089874, "ms": 10037.3, "usage": {"input_tokens": 326, "output_tokens": 0}}
+{"i": 9, "label": "pending_transfer", "pred": "pending_transfer", "prob": 0.9986054016130501, "ms": 9194.3, "usage": {"input_tokens": 305, "output_tokens": 0}}
+{"i": 10, "label": "get_physical_card", "pred": "get_physical_card", "prob": 0.9782349254769643, "ms": 9636.7, "usage": {"input_tokens": 306, "output_tokens": 0}}
+{"i": 11, "label": "virtual_card_not_working", "pred": "virtual_card_not_working", "prob": 0.9992098152536025, "ms": 10338.8, "usage": {"input_tokens": 301, "output_tokens": 0}}

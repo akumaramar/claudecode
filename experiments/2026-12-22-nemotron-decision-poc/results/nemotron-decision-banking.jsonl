@@ -1,0 +1,8 @@
+{"i": 0, "label": "exchange_rate", "pred": "exchange_rate", "prob": 0.9999162882627969, "ms": 60084.1, "usage": {"input_tokens": 1706, "output_tokens": 0}}
+{"i": 1, "label": "getting_spare_card", "pred": "getting_spare_card", "prob": 0.9999536789546005, "ms": 60396.5, "usage": {"input_tokens": 1705, "output_tokens": 0}}
+{"i": 2, "label": "pending_transfer", "pred": "pending_transfer", "prob": 0.9988330463481262, "ms": 60888.2, "usage": {"input_tokens": 1729, "output_tokens": 0}}
+{"i": 3, "label": "supported_cards_and_currencies", "pred": "supported_cards_and_currencies", "prob": 0.9999399967443567, "ms": 61139.4, "usage": {"input_tokens": 1709, "output_tokens": 0}}
+{"i": 4, "label": "top_up_reverted", "pred": "top_up_reverted", "prob": 0.9999302996369702, "ms": 60545.4, "usage": {"input_tokens": 1707, "output_tokens": 0}}
+{"i": 5, "label": "Refund_not_showing_up", "pred": "Refund_not_showing_up", "prob": 0.9998835509864612, "ms": 59678.2, "usage": {"input_tokens": 1705, "output_tokens": 0}}
+{"i": 6, "label": "getting_spare_card", "pred": "getting_spare_card", "prob": 0.9998834737775235, "ms": 59792.1, "usage": {"input_tokens": 1710, "output_tokens": 0}}
+{"i": 7, "label": "lost_or_stolen_card", "pred": "lost_or_stolen_card", "prob": 0.9999423910882669, "ms": 60394.8, "usage": {"input_tokens": 1707, "output_tokens": 0}}

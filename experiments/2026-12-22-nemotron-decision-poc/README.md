@@ -1,6 +1,6 @@
 # nemotron-decision-poc
 
-Status: active
+Status: done
 Started: 2026-12-22
 
 ## Question
@@ -37,7 +37,28 @@ run time, before any accuracy results from the full run were seen.
 
 ## Findings
 
-- TF-IDF with logistic regression: 94 of 100 correct, median 2.61 ms (`baseline_tfidf.log`).
-- Nemotron 3.5 Decision against Ministral 3 8B: run in progress. Files in `results/` are partial snapshots until this line changes.
+Run on 22 December 2026, 4 CPU cores, no GPU, both 8B models at 4 bits (Q4_K_M).
+
+| Test | Nemotron 3.5 Decision | Ministral 3 8B | TF-IDF classifier |
+| --- | --- | --- | --- |
+| Banking, 10 options, 100 items | 98 correct, 9.7 s | 72 correct, 7.8 s | 94 correct, 2.6 ms (all 77 options) |
+| Same, option order reversed | 97 correct, 9.6 s | 78 correct, 7.1 s | not applicable |
+| Same answer in both orders | 99 of 100 | 82 of 100 | not applicable |
+| Banking, 77 options, 8 items | 8 correct, 60.4 s | 7 correct, 5.4 s | |
+| Prompt injection, 32 items | 30 correct, 4.9 s | 30 correct, 4.9 s | |
+
+Times are medians per item.
+
+- Accuracy pass mark met, probability pass mark met (94 of 95 correct at 0.9 or higher).
+- Speed pass mark (3 times faster) missed: Nemotron was slower on this CPU. Ministral
+  reused the cached start of its prompt; Nemotron reads the text before the options, so
+  it could not.
+- Banking77 is public and Nemotron may have trained on it. It matched several odd labels
+  that a new reader would be unlikely to guess. On the 32 items written for this test the
+  two models tied.
+- One wrong answer had a probability of 0.998, so a cutoff does not catch every error.
+
+`report.log` has the full summary. `rerun/` holds a clean restart of the first 12 items of
+two tests for each model: all 48 answers were identical.
 
 Full write-up: [evaluation report](https://claude.ai/artifact/683GGSb3HfEozWSWkTEcfS) (private link).

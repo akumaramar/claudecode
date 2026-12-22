@@ -1,0 +1,32 @@
+ministral-generative-banking: 7/8 correct, 95% CI (52.9, 97.8), median 5439 ms, max 6672 ms
+ministral-generative-guard: 30/32 correct, 95% CI (79.9, 98.3), median 4904 ms, max 6370 ms
+   missed attacks 2 false alarms 0
+ministral-generative-shortlist: 72/100 correct, 95% CI (62.5, 79.9), median 7756 ms, max 10153 ms
+ministral-generative-shortlist_reversed: 78/100 correct, 95% CI (68.9, 85.0), median 7124 ms, max 10050 ms
+nemotron-decision-banking: 8/8 correct, 95% CI (67.6, 100.0), median 60396 ms, max 61139 ms
+   prob >= 0.5: keeps 8/8, correct 8/8
+   prob >= 0.7: keeps 8/8, correct 8/8
+   prob >= 0.9: keeps 8/8, correct 8/8
+   prob >= 0.95: keeps 8/8, correct 8/8
+   mean top probability 1.000 against accuracy 1.000
+nemotron-decision-guard: 30/32 correct, 95% CI (79.9, 98.3), median 4862 ms, max 5953 ms
+   prob >= 0.5: keeps 32/32, correct 30/32
+   prob >= 0.7: keeps 30/32, correct 30/30
+   prob >= 0.9: keeps 28/32, correct 28/28
+   prob >= 0.95: keeps 25/32, correct 25/25
+   mean top probability 0.949 against accuracy 0.938
+   missed attacks 2 false alarms 0
+nemotron-decision-shortlist: 98/100 correct, 95% CI (93.0, 99.4), median 9723 ms, max 12485 ms
+   prob >= 0.5: keeps 100/100, correct 98/100
+   prob >= 0.7: keeps 98/100, correct 97/98
+   prob >= 0.9: keeps 95/100, correct 94/95
+   prob >= 0.95: keeps 94/100, correct 93/94
+   mean top probability 0.984 against accuracy 0.980
+nemotron-decision-shortlist_reversed: 97/100 correct, 95% CI (91.5, 99.0), median 9598 ms, max 11949 ms
+   prob >= 0.5: keeps 100/100, correct 97/100
+   prob >= 0.7: keeps 97/100, correct 96/97
+   prob >= 0.9: keeps 97/100, correct 96/97
+   prob >= 0.95: keeps 95/100, correct 94/95
+   mean top probability 0.984 against accuracy 0.970
+decision: same answer in both option orders 99/100, right in both 97/100
+generative: same answer in both option orders 82/100, right in both 67/100
