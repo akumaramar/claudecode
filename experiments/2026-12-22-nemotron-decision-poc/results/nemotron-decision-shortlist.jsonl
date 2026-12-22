@@ -36,3 +36,14 @@
 {"i": 35, "label": "unable_to_verify_identity", "pred": "unable_to_verify_identity", "prob": 0.9992638263047816, "ms": 10283.8, "usage": {"input_tokens": 309, "output_tokens": 0}}
 {"i": 36, "label": "automatic_top_up", "pred": "automatic_top_up", "prob": 0.9987188253772054, "ms": 11092.8, "usage": {"input_tokens": 302, "output_tokens": 0}}
 {"i": 37, "label": "card_payment_not_recognised", "pred": "card_payment_not_recognised", "prob": 0.9950474212917005, "ms": 11682.6, "usage": {"input_tokens": 337, "output_tokens": 0}}
+{"i": 38, "label": "top_up_failed", "pred": "top_up_failed", "prob": 0.9988812180381265, "ms": 9615.5, "usage": {"input_tokens": 302, "output_tokens": 0}}
+{"i": 39, "label": "receiving_money", "pred": "receiving_money", "prob": 0.9706114871713988, "ms": 9266.0, "usage": {"input_tokens": 303, "output_tokens": 0}}
+{"i": 40, "label": "request_refund", "pred": "request_refund", "prob": 0.9992514820058381, "ms": 9997.4, "usage": {"input_tokens": 323, "output_tokens": 0}}
+{"i": 41, "label": "declined_transfer", "pred": "declined_transfer", "prob": 0.9992394998115359, "ms": 10225.1, "usage": {"input_tokens": 302, "output_tokens": 0}}
+{"i": 42, "label": "declined_card_payment", "pred": "declined_card_payment", "prob": 0.9757221145810286, "ms": 10159.1, "usage": {"input_tokens": 310, "output_tokens": 0}}
+{"i": 43, "label": "card_payment_wrong_exchange_rate", "pred": "exchange_rate", "prob": 0.9983643643125651, "ms": 9831.0, "usage": {"input_tokens": 315, "output_tokens": 0}}
+{"i": 44, "label": "card_payment_fee_charged", "pred": "card_payment_fee_charged", "prob": 0.9993098816635543, "ms": 9181.3, "usage": {"input_tokens": 310, "output_tokens": 0}}
+{"i": 45, "label": "card_payment_fee_charged", "pred": "card_payment_fee_charged", "prob": 0.9988346604454018, "ms": 9424.7, "usage": {"input_tokens": 314, "output_tokens": 0}}
+{"i": 46, "label": "apple_pay_or_google_pay", "pred": "apple_pay_or_google_pay", "prob": 0.9990428363028188, "ms": 9158.3, "usage": {"input_tokens": 304, "output_tokens": 0}}
+{"i": 47, "label": "card_payment_wrong_exchange_rate", "pred": "card_payment_wrong_exchange_rate", "prob": 0.9983407132685782, "ms": 9531.4, "usage": {"input_tokens": 304, "output_tokens": 0}}
+{"i": 48, "label": "request_refund", "pred": "request_refund", "prob": 0.9979460656853762, "ms": 9865.2, "usage": {"input_tokens": 317, "output_tokens": 0}}
