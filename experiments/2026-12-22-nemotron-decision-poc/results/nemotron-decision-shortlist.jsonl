@@ -66,3 +66,8 @@
 {"i": 65, "label": "transfer_timing", "pred": "transfer_timing", "prob": 0.9975706950390029, "ms": 9423.6, "usage": {"input_tokens": 304, "output_tokens": 0}}
 {"i": 66, "label": "top_up_limits", "pred": "top_up_limits", "prob": 0.9984444632643028, "ms": 8909.9, "usage": {"input_tokens": 309, "output_tokens": 0}}
 {"i": 67, "label": "order_physical_card", "pred": "country_support", "prob": 0.649939133446632, "ms": 9207.4, "usage": {"input_tokens": 292, "output_tokens": 0}}
+{"i": 68, "label": "top_up_by_card_charge", "pred": "top_up_by_card_charge", "prob": 0.9991331446904901, "ms": 9365.3, "usage": {"input_tokens": 309, "output_tokens": 0}}
+{"i": 69, "label": "direct_debit_payment_not_recognised", "pred": "direct_debit_payment_not_recognised", "prob": 0.9986866679927977, "ms": 9669.8, "usage": {"input_tokens": 316, "output_tokens": 0}}
+{"i": 70, "label": "card_delivery_estimate", "pred": "card_delivery_estimate", "prob": 0.9986004446651049, "ms": 9409.0, "usage": {"input_tokens": 300, "output_tokens": 0}}
+{"i": 71, "label": "exchange_via_app", "pred": "exchange_via_app", "prob": 0.6087374800544058, "ms": 9491.2, "usage": {"input_tokens": 298, "output_tokens": 0}}
+{"i": 72, "label": "transfer_fee_charged", "pred": "transfer_fee_charged", "prob": 0.9969587364096331, "ms": 11301.2, "usage": {"input_tokens": 342, "output_tokens": 0}}
