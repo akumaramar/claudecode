@@ -1,0 +1,1 @@
+{"system": "tfidf_logreg", "n": 100, "correct": 94, "train_seconds": 22.2, "median_ms": 2.61}

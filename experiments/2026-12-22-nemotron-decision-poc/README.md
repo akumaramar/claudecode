@@ -11,11 +11,23 @@ probabilities that identify which answers to escalate?
 
 ## How to run
 
-Nothing to run yet. The planned design is in section 4 of the
-[evaluation report](https://claude.ai/artifact/683GGSb3HfEozWSWkTEcfS) (private link).
+`DATA` is the `banking_data` folder of a clone of
+https://github.com/PolyAI-LDN/task-specific-datasets.
+
+```sh
+python3 prepare.py DATA
+uv run --no-project --with-requirements requirements.txt python baseline_tfidf.py DATA
+```
+
+`run.py` queries a llama.cpp server (build b13263 or later) and `report.py` summarises
+the results. Neither has been used against a model yet.
+
+`banking_items.jsonl` and `banking_labels.json` come from Banking77 by PolyAI (CC BY 4.0).
+`guard_items.jsonl` was written for this test.
 
 ## Findings
 
-No measurements yet: the test has not been run. The report uses published evidence only.
-The model card is reachable; the weights download from us.aws.cdn.hf.co, which the
-sandbox network does not allow yet.
+- TF-IDF with logistic regression: 94 of 100 correct, median 2.61 ms (`baseline_tfidf.log`).
+- Nemotron 3.5 Decision: not run yet. The weights download from us.aws.cdn.hf.co.
+
+Full write-up: [evaluation report](https://claude.ai/artifact/683GGSb3HfEozWSWkTEcfS) (private link).
