@@ -30,3 +30,9 @@
 {"i": 29, "label": "getting_spare_card", "pred": "getting_spare_card", "prob": 0.9933955227958897, "ms": 9793.6, "usage": {"input_tokens": 294, "output_tokens": 0}}
 {"i": 30, "label": "change_pin", "pred": "change_pin", "prob": 0.9990597623025118, "ms": 9331.2, "usage": {"input_tokens": 285, "output_tokens": 0}}
 {"i": 31, "label": "lost_or_stolen_card", "pred": "lost_or_stolen_card", "prob": 0.9921451276391204, "ms": 10379.1, "usage": {"input_tokens": 314, "output_tokens": 0}}
+{"i": 32, "label": "order_physical_card", "pred": "order_physical_card", "prob": 0.9979460407830104, "ms": 11486.1, "usage": {"input_tokens": 308, "output_tokens": 0}}
+{"i": 33, "label": "top_up_by_cash_or_cheque", "pred": "top_up_by_cash_or_cheque", "prob": 0.9990541393149776, "ms": 9840.6, "usage": {"input_tokens": 310, "output_tokens": 0}}
+{"i": 34, "label": "transfer_fee_charged", "pred": "transfer_fee_charged", "prob": 0.9991443546248848, "ms": 9549.9, "usage": {"input_tokens": 311, "output_tokens": 0}}
+{"i": 35, "label": "unable_to_verify_identity", "pred": "unable_to_verify_identity", "prob": 0.9992638263047816, "ms": 10283.8, "usage": {"input_tokens": 309, "output_tokens": 0}}
+{"i": 36, "label": "automatic_top_up", "pred": "automatic_top_up", "prob": 0.9987188253772054, "ms": 11092.8, "usage": {"input_tokens": 302, "output_tokens": 0}}
+{"i": 37, "label": "card_payment_not_recognised", "pred": "card_payment_not_recognised", "prob": 0.9950474212917005, "ms": 11682.6, "usage": {"input_tokens": 337, "output_tokens": 0}}
