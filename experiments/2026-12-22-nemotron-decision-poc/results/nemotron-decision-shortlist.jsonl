@@ -51,3 +51,10 @@
 {"i": 50, "label": "beneficiary_not_allowed", "pred": "beneficiary_not_allowed", "prob": 0.9977032494164647, "ms": 9679.2, "usage": {"input_tokens": 317, "output_tokens": 0}}
 {"i": 51, "label": "terminate_account", "pred": "terminate_account", "prob": 0.9983151139361319, "ms": 9167.8, "usage": {"input_tokens": 315, "output_tokens": 0}}
 {"i": 52, "label": "receiving_money", "pred": "receiving_money", "prob": 0.9984232202709101, "ms": 9829.3, "usage": {"input_tokens": 296, "output_tokens": 0}}
+{"i": 53, "label": "unable_to_verify_identity", "pred": "unable_to_verify_identity", "prob": 0.9991202108202748, "ms": 10579.8, "usage": {"input_tokens": 299, "output_tokens": 0}}
+{"i": 54, "label": "pending_top_up", "pred": "pending_top_up", "prob": 0.9982684332102919, "ms": 10367.4, "usage": {"input_tokens": 310, "output_tokens": 0}}
+{"i": 55, "label": "atm_support", "pred": "atm_support", "prob": 0.9985442608003672, "ms": 10061.7, "usage": {"input_tokens": 301, "output_tokens": 0}}
+{"i": 56, "label": "card_arrival", "pred": "card_arrival", "prob": 0.9987370315756021, "ms": 9968.5, "usage": {"input_tokens": 311, "output_tokens": 0}}
+{"i": 57, "label": "atm_support", "pred": "atm_support", "prob": 0.9975541320425094, "ms": 9095.1, "usage": {"input_tokens": 296, "output_tokens": 0}}
+{"i": 58, "label": "declined_cash_withdrawal", "pred": "declined_cash_withdrawal", "prob": 0.99882650626506, "ms": 11159.0, "usage": {"input_tokens": 323, "output_tokens": 0}}
+{"i": 59, "label": "cancel_transfer", "pred": "cancel_transfer", "prob": 0.9812374269419516, "ms": 9203.0, "usage": {"input_tokens": 303, "output_tokens": 0}}
