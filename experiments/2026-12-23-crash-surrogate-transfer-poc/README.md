@@ -77,20 +77,27 @@ With no runs of the new vehicle the pretrained error is 13.23% (ADAS) and 11.29%
 
 - Mark 1 missed: at N = 2 pretrained is 4.53% against 3.13%, and 6.83% against 6.69%.
 - Mark 2 missed: 4% error needs 3 runs against 2 from scratch (ADAS), and 5 against 5 (Yaris).
-- Mark 3 missed: interpolation has the lower mean error at every N on both vehicles.
-- Pretraining clearly helps with one run. From two runs on, the order between pretrained and scratch
-  depends on the settings: `sensitivity.py` shows scratch ahead at N = 5 with 2,000 updates, while the
-  chosen 500 updates put pretrained ahead. So this is no reliable saving, not proof of harm.
+- Mark 3 missed: interpolation has a lower mean error than pretrained at every N on both
+  vehicles. The exploratory replay variant was slightly better than interpolation on ADAS at N = 1 and 3.
+  On ADAS other learning rates also let pretrained beat interpolation at N = 3 and 5; on Yaris none did.
+- Pretraining clearly helps with one run. From two to five runs, the order between pretrained and scratch
+  depends on the settings (`sensitivity.py`). At N = 5, more updates or a higher learning rate put
+  scratch ahead on Yaris; on ADAS pretrained stays ahead at the chosen rates and the two are nearly
+  level at their best rates (0.83% against 0.76%). At N = 8 pretrained is ahead on both vehicles, at the
+  one setting tested. So this is no reliable saving, not proof of harm.
+- The second tuning again chose the lowest learning rate for pretrained, so its best may lie outside the grid.
 - Means hide a wide spread between draws. Medians are in the logs.
 - OLC error is mixed: on ADAS pretraining beats scratch at every N, and interpolation up to N = 5. On
-  Yaris interpolation is best at every N. Many low speed Yaris runs have no OLC value in the window.
+  Yaris interpolation is best at every N. Runs with no OLC value
+  (a quarter or more on Yaris, a few on ADAS) are dropped per method, so averages are not on identical runs.
 - The first run said pretraining was worse than scratch from two to five runs. That conclusion was
   partly caused by the misaligned Silverado curves and is withdrawn.
 
 What this does not show: anything about Crashtral's own accuracy. This uses 2 source vehicles with 23
 or 31 runs, one varying input and about 9,500 weights, against 8 vehicles, 40,000 runs and up to 1.5
 billion parameters. The paper reports successful adaptation even for its smallest, 29 million
-parameter model, so this result differs from Mistral's. Amount of source data and the fine-tuning
+parameter model, so this does not reproduce Mistral's saving. The tests are not
+directly comparable: Mistral used 10 or more target runs and varied the design. Amount of source data and the fine-tuning
 recipe are possible reasons; neither was tested. With only speed varying, the problem suits
 interpolation.
 
@@ -103,6 +110,10 @@ Download `CrashEstimation.zip` (1.1 GB) from the dataset page and unzip it into 
     .venv/bin/python run.py tune data/raw.npz tuning.json
     .venv/bin/python run.py ADAS_Small_Vehicle data/raw.npz results_ADAS_Small_Vehicle.json
     .venv/bin/python run.py Toyota_Yaris_Coarse data/raw.npz results_Toyota_Yaris_Coarse.json
+    .venv/bin/python sensitivity.py ADAS_Small_Vehicle data/raw.npz sensitivity_ADAS_Small_Vehicle.json
     .venv/bin/python sensitivity.py Toyota_Yaris_Coarse data/raw.npz sensitivity_Toyota_Yaris_Coarse.json
 
 About 5 minutes per vehicle on 4 CPU cores, 6 minutes for tuning.
+
+A clean rerun of extraction and both vehicles, from a fresh clone and environment, gave 420 identical
+results. Tuning and sensitivity were not repeated.
