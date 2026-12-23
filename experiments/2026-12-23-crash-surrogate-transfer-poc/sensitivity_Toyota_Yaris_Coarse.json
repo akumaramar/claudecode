@@ -1,0 +1,581 @@
+{
+"pretrain_fit": 0.2329294799494132,
+"rows": [
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0001,
+"test": 8.485412800096599,
+"train": 0.035405475618483076
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0003,
+"test": 8.432956070765773,
+"train": 0.021328142844365544
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.001,
+"test": 8.463460382069478,
+"train": 0.015578526750303062
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.003,
+"test": 17.24450508708707,
+"train": 0.015502976707731406
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0001,
+"test": 8.378571308532766,
+"train": 0.013870463730950208
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0003,
+"test": 8.339890702296062,
+"train": 0.009321630256167508
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.001,
+"test": 8.372562548688569,
+"train": 0.0074086119546918116
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.003,
+"test": 17.394402725017777,
+"train": 0.007357985504824351
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0001,
+"test": 46.049843437891035,
+"train": 0.2938222559103311
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0003,
+"test": 45.59761644871949,
+"train": 0.10437139418406982
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 500,
+"lr": 0.001,
+"test": 44.61406792130987,
+"train": 0.04667821653834795
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 500,
+"lr": 0.003,
+"test": 40.83055160013141,
+"train": 0.02741706081726884
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0001,
+"test": 45.789037725433836,
+"train": 0.062192927719220935
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0003,
+"test": 45.490072604460856,
+"train": 0.028324136913036962
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.001,
+"test": 44.350859668401746,
+"train": 0.017087082817365203
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 1,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.003,
+"test": 40.76504524302693,
+"train": 0.01149200930308362
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0001,
+"test": 6.825819083741408,
+"train": 0.0834360660298014
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0003,
+"test": 6.759077382679157,
+"train": 0.04256954946658005
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.001,
+"test": 6.74973214095377,
+"train": 0.027988565130107796
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.003,
+"test": 8.25357364542686,
+"train": 0.02772846294868292
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0001,
+"test": 6.896880625569237,
+"train": 0.02579204848660436
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0003,
+"test": 6.840345210935145,
+"train": 0.016511034230696685
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.001,
+"test": 6.901667145074349,
+"train": 0.011921214089045704
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.003,
+"test": 8.306511314505503,
+"train": 0.011526510532139097
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0001,
+"test": 10.515097707229906,
+"train": 1.189598490933807
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0003,
+"test": 6.689184014231486,
+"train": 0.2996953991875481
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 500,
+"lr": 0.001,
+"test": 6.2054941298363016,
+"train": 0.11328686476880219
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 500,
+"lr": 0.003,
+"test": 6.6511552826226055,
+"train": 0.062013997452168866
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0001,
+"test": 5.9423546976097334,
+"train": 0.15556920629210302
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0003,
+"test": 6.053454903435812,
+"train": 0.06154773886149615
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.001,
+"test": 6.423199904929416,
+"train": 0.027607741795146645
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 2,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.003,
+"test": 6.816748656482822,
+"train": 0.019957260275198483
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0001,
+"test": 6.390123084383823,
+"train": 0.2543835136001261
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0003,
+"test": 6.344196175449839,
+"train": 0.09738280824225701
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.001,
+"test": 6.303978563449002,
+"train": 0.07080061186084902
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.003,
+"test": 7.799398643083765,
+"train": 0.08020832450379735
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0001,
+"test": 6.369319771166158,
+"train": 0.06386940292513732
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0003,
+"test": 6.386258958144858,
+"train": 0.03600710258236845
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.001,
+"test": 6.588561970552988,
+"train": 0.025853696445075174
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.003,
+"test": 7.883402610459005,
+"train": 0.029041452000470987
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0001,
+"test": 8.386840964734038,
+"train": 1.8411830796609454
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0003,
+"test": 6.7883677479929405,
+"train": 1.0286079552241765
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 500,
+"lr": 0.001,
+"test": 5.379917518464235,
+"train": 0.48940598589162587
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 500,
+"lr": 0.003,
+"test": 5.052930082839249,
+"train": 0.31941129045982625
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0001,
+"test": 5.703405061463641,
+"train": 0.6653734636769548
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0003,
+"test": 4.936501144521295,
+"train": 0.29183584097803983
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.001,
+"test": 4.726223625481772,
+"train": 0.16302085673694378
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 3,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.003,
+"test": 4.613325566147662,
+"train": 0.08988860908336921
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0001,
+"test": 2.836753810036952,
+"train": 0.3723470709546815
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.0003,
+"test": 2.6262690496592245,
+"train": 0.2108454609723711
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.001,
+"test": 2.5215395045303475,
+"train": 0.13704296588805978
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 500,
+"lr": 0.003,
+"test": 2.816864334276617,
+"train": 0.15486375415777975
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0001,
+"test": 2.7000771730656896,
+"train": 0.13114343867969674
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.0003,
+"test": 2.6625756109657304,
+"train": 0.06607260903465866
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.001,
+"test": 2.483060006188316,
+"train": 0.04965695066302733
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "pretrained",
+"steps": 2000,
+"lr": 0.003,
+"test": 2.6277127143001207,
+"train": 0.06525662895750284
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0001,
+"test": 5.0937953467409285,
+"train": 2.435631055837626
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 500,
+"lr": 0.0003,
+"test": 3.581087547431232,
+"train": 1.4402074635299944
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 500,
+"lr": 0.001,
+"test": 2.7212489905396673,
+"train": 0.8070153421707191
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 500,
+"lr": 0.003,
+"test": 2.192552167874923,
+"train": 0.48010314160310885
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0001,
+"test": 3.011343642989119,
+"train": 1.0227115688866477
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.0003,
+"test": 2.196009247071945,
+"train": 0.5485902255638981
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.001,
+"test": 1.5703163141108103,
+"train": 0.30277480876635
+},
+{
+"target": "Toyota_Yaris_Coarse",
+"n": 5,
+"method": "scratch",
+"steps": 2000,
+"lr": 0.003,
+"test": 1.272307987779199,
+"train": 0.1260884832544339
+}
+]
+}

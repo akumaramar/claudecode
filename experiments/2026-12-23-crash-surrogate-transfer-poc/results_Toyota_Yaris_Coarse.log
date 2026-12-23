@@ -1,0 +1,10 @@
+{'2014_Chevy_Silverado': 7, 'ADAS_Small_Vehicle': 16, 'Toyota_Yaris_Coarse': 24} runs
+/home/user/claudecode/experiments/2026-12-23-crash-surrogate-transfer-poc/run.py:112: RuntimeWarning: invalid value encountered in multiply
+  gap = s * fine - 0.5 * a * dt ** 2 - car
+Toyota_Yaris_Coarse    N=0 | pretrained  11.29% (median 11.33) OLC  3.44 g
+Toyota_Yaris_Coarse    N=1 | pretrained   8.49% (median 7.68) OLC  4.05 g | replay   7.31% (median 6.55) OLC  2.33 g | scratch  45.60% (median 51.02) OLC  4.33 g | interpolation   3.65% (median 3.58) OLC  0.78 g
+Toyota_Yaris_Coarse    N=2 | pretrained   6.83% (median 7.18) OLC  1.99 g | replay   6.30% (median 6.70) OLC  2.47 g | scratch   6.69% (median 5.31) OLC  2.68 g | interpolation   2.08% (median 1.71) OLC  0.58 g
+Toyota_Yaris_Coarse    N=3 | pretrained   6.39% (median 5.55) OLC  1.45 g | replay   5.53% (median 4.91) OLC  2.17 g | scratch   6.79% (median 4.27) OLC  2.43 g | interpolation   2.33% (median 1.94) OLC  0.82 g
+Toyota_Yaris_Coarse    N=5 | pretrained   2.84% (median 1.24) OLC  0.62 g | replay   3.40% (median 2.66) OLC  1.80 g | scratch   3.58% (median 1.93) OLC  1.04 g | interpolation   1.03% (median 0.97) OLC  0.29 g
+Toyota_Yaris_Coarse    N=8 | pretrained   1.31% (median 1.12) OLC  0.59 g | replay   2.78% (median 2.60) OLC  1.62 g | scratch   2.19% (median 2.23) OLC  1.44 g | interpolation   0.90% (median 0.86) OLC  0.18 g
+seconds 266.9

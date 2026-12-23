@@ -1,0 +1,11 @@
+{'2014_Chevy_Silverado': 7, 'ADAS_Small_Vehicle': 16, 'Toyota_Yaris_Coarse': 24} runs
+500 0.0001 {'pretrained': 4.0810741678797156, 'scratch': 5.948223967556723, 'interpolation': 6.492602976347963}
+500 0.0003 {'pretrained': 4.429911898458764, 'scratch': 5.441977241171154, 'interpolation': 6.492602976347963}
+500 0.001 {'pretrained': 4.829768667923053, 'scratch': 5.777132967141502, 'interpolation': 6.492602976347963}
+500 0.003 {'pretrained': 5.824018245906201, 'scratch': 6.589059536481727, 'interpolation': 6.492602976347963}
+2000 0.0001 {'pretrained': 4.567140581375739, 'scratch': 5.223326118774282, 'interpolation': 6.492602976347963}
+2000 0.0003 {'pretrained': 4.554540235068698, 'scratch': 5.360531464468735, 'interpolation': 6.492602976347963}
+2000 0.001 {'pretrained': 4.731828008753409, 'scratch': 5.64213296023387, 'interpolation': 6.492602976347963}
+2000 0.003 {'pretrained': 5.824531505105073, 'scratch': 6.526056531605721, 'interpolation': 6.492602976347963}
+chosen {'lr_pre': 0.003, 'steps_pre': 4000, 'steps': 500, 'lr_ft': 0.0001, 'lr_scratch': 0.0003}
+seconds 351.8

@@ -1,7 +1,7 @@
 """Exploratory, after the result: does the learning rate explain it?
 
 Usage: python sensitivity.py <vehicle> <raw.npz> <output .json>
-Reports test error and error on the N training runs themselves, for several learning rates.
+Reports test error and error on the N training runs themselves, for several learning rates and update counts.
 """
 import json
 import sys
@@ -27,14 +27,15 @@ s, u = data[veh]
 rows = []
 for n in (1, 2, 3, 5):
     idx = np.stack([np.sort(np.random.default_rng([n, d]).choice(len(s), n, False)) for d in range(10)])
-    go = jax.jit(jax.vmap(lambda p, a, b, lr: run.fit(p, a, np.full(n, 2), b, np.ones(n), lr, cfg["steps"]),
-                          (0, 0, 0, None)))
-    for m, p in (("pretrained", pre), ("scratch", p0)):
-        for lr in (3e-4, 1e-3, 3e-3):
+    gos = {st: jax.jit(jax.vmap(lambda p, a, b, lr, st=st: run.fit(p, a, np.full(n, 2), b, np.ones(n), lr, st),
+                                (0, 0, 0, None))) for st in (500, 2000)}
+    for m, p, st in ((m, p, st) for m, p in (("pretrained", pre), ("scratch", p0)) for st in (500, 2000)):
+        go = gos[st]
+        for lr in (1e-4, 3e-4, 1e-3, 3e-3):
             up = np.asarray(f(go(p, s[idx], u[idx], lr), s, np.full(len(s), 2)))
             te = [np.setdiff1d(np.arange(len(s)), i) for i in idx]
             a = np.mean([run.score(up[d][te[d]], u[te[d]], s[te[d]])[0] for d in range(10)])
             b = np.mean([run.score(up[d][idx[d]], u[idx[d]], s[idx[d]])[0] for d in range(10)])
-            rows.append(dict(target=veh, n=n, method=m, lr=lr, test=float(a), train=float(b)))
-            print(f"{veh} N={n} {m:10s} lr={lr:g} test {a:6.2f}% train {b:6.2f}%", flush=True)
+            rows.append(dict(target=veh, n=n, method=m, steps=st, lr=lr, test=float(a), train=float(b)))
+            print(f"{veh} N={n} {m:10s} steps={st} lr={lr:g} test {a:6.2f}% train {b:6.2f}%", flush=True)
 json.dump(dict(pretrain_fit=float(fit_src), rows=rows), open(out, "w"), indent=0)
