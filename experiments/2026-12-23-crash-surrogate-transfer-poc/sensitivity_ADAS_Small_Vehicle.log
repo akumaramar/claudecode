@@ -1,0 +1,27 @@
+/home/user/claudecode/experiments/2026-12-23-crash-surrogate-transfer-poc/run.py:105: RuntimeWarning: invalid value encountered in multiply
+  gap = s * fine - 0.5 * a * dt ** 2 - car
+pretraining fit on its own two vehicles 0.27%
+ADAS_Small_Vehicle N=1 pretrained lr=0.0003 test   8.74% train   0.01%
+ADAS_Small_Vehicle N=1 pretrained lr=0.001 test   7.87% train   0.01%
+ADAS_Small_Vehicle N=1 pretrained lr=0.003 test  14.60% train   0.01%
+ADAS_Small_Vehicle N=1 scratch    lr=0.0003 test  32.51% train   0.03%
+ADAS_Small_Vehicle N=1 scratch    lr=0.001 test  32.18% train   0.01%
+ADAS_Small_Vehicle N=1 scratch    lr=0.003 test  30.16% train   0.01%
+ADAS_Small_Vehicle N=2 pretrained lr=0.0003 test   7.77% train   0.01%
+ADAS_Small_Vehicle N=2 pretrained lr=0.001 test   7.57% train   0.01%
+ADAS_Small_Vehicle N=2 pretrained lr=0.003 test   5.13% train   0.01%
+ADAS_Small_Vehicle N=2 scratch    lr=0.0003 test   3.94% train   0.08%
+ADAS_Small_Vehicle N=2 scratch    lr=0.001 test   3.67% train   0.02%
+ADAS_Small_Vehicle N=2 scratch    lr=0.003 test   3.41% train   0.01%
+ADAS_Small_Vehicle N=3 pretrained lr=0.0003 test   6.56% train   0.02%
+ADAS_Small_Vehicle N=3 pretrained lr=0.001 test   6.11% train   0.01%
+ADAS_Small_Vehicle N=3 pretrained lr=0.003 test   4.14% train   0.01%
+ADAS_Small_Vehicle N=3 scratch    lr=0.0003 test   2.60% train   0.39%
+ADAS_Small_Vehicle N=3 scratch    lr=0.001 test   2.07% train   0.12%
+ADAS_Small_Vehicle N=3 scratch    lr=0.003 test   2.24% train   0.04%
+ADAS_Small_Vehicle N=5 pretrained lr=0.0003 test   3.43% train   0.10%
+ADAS_Small_Vehicle N=5 pretrained lr=0.001 test   3.04% train   0.07%
+ADAS_Small_Vehicle N=5 pretrained lr=0.003 test   2.51% train   0.07%
+ADAS_Small_Vehicle N=5 scratch    lr=0.0003 test   1.58% train   0.42%
+ADAS_Small_Vehicle N=5 scratch    lr=0.001 test   0.95% train   0.22%
+ADAS_Small_Vehicle N=5 scratch    lr=0.003 test   0.85% train   0.17%

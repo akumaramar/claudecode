@@ -1,0 +1,15 @@
+{'2014_Chevy_Silverado': 7, 'ADAS_Small_Vehicle': 16, 'Toyota_Yaris_Coarse': 24} runs
+/home/user/claudecode/experiments/2026-12-23-crash-surrogate-transfer-poc/run.py:105: RuntimeWarning: invalid value encountered in multiply
+  gap = s * fine - 0.5 * a * dt ** 2 - car
+/home/user/claudecode/experiments/2026-12-23-crash-surrogate-transfer-poc/run.py:115: RuntimeWarning: Mean of empty slice
+  return float(e.mean() * 100), float(np.nanmean(o)), int(np.isnan(o).sum())
+500 0.0003 {'pretrained': 13.290098901731293, 'scratch': 13.662472496369741, 'interpolation': 15.456185480938439}
+500 0.001 {'pretrained': 13.460432640644532, 'scratch': 13.53363562801429, 'interpolation': 15.456185480938439}
+500 0.003 {'pretrained': 14.790776540640655, 'scratch': 14.3914497581884, 'interpolation': 15.456185480938439}
+500 0.01 {'pretrained': 15.262030703158933, 'scratch': 15.592338756104297, 'interpolation': 15.456185480938439}
+2000 0.0003 {'pretrained': 13.201580486393848, 'scratch': 13.362000696789616, 'interpolation': 15.456185480938439}
+2000 0.001 {'pretrained': 13.281487043209802, 'scratch': 13.603026654582347, 'interpolation': 15.456185480938439}
+2000 0.003 {'pretrained': 14.499479017122422, 'scratch': 14.786047149146057, 'interpolation': 15.456185480938439}
+2000 0.01 {'pretrained': 14.732692842885138, 'scratch': 15.097783463980997, 'interpolation': 15.456185480938439}
+chosen {'lr_pre': 0.003, 'steps_pre': 4000, 'steps': 2000, 'lr_ft': 0.0003, 'lr_scratch': 0.0003}
+seconds 418.1

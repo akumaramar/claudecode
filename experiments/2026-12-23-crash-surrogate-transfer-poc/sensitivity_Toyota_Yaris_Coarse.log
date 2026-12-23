@@ -1,0 +1,29 @@
+/home/user/claudecode/experiments/2026-12-23-crash-surrogate-transfer-poc/run.py:105: RuntimeWarning: invalid value encountered in multiply
+  gap = s * fine - 0.5 * a * dt ** 2 - car
+pretraining fit on its own two vehicles 0.30%
+/home/user/claudecode/experiments/2026-12-23-crash-surrogate-transfer-poc/run.py:115: RuntimeWarning: Mean of empty slice
+  return float(e.mean() * 100), float(np.nanmean(o)), int(np.isnan(o).sum())
+Toyota_Yaris_Coarse N=1 pretrained lr=0.0003 test  13.03% train   0.01%
+Toyota_Yaris_Coarse N=1 pretrained lr=0.001 test  13.62% train   0.01%
+Toyota_Yaris_Coarse N=1 pretrained lr=0.003 test  22.54% train   0.01%
+Toyota_Yaris_Coarse N=1 scratch    lr=0.0003 test  45.53% train   0.03%
+Toyota_Yaris_Coarse N=1 scratch    lr=0.001 test  44.51% train   0.02%
+Toyota_Yaris_Coarse N=1 scratch    lr=0.003 test  41.02% train   0.01%
+Toyota_Yaris_Coarse N=2 pretrained lr=0.0003 test   9.87% train   0.01%
+Toyota_Yaris_Coarse N=2 pretrained lr=0.001 test   9.82% train   0.01%
+Toyota_Yaris_Coarse N=2 pretrained lr=0.003 test  10.27% train   0.01%
+Toyota_Yaris_Coarse N=2 scratch    lr=0.0003 test   6.13% train   0.06%
+Toyota_Yaris_Coarse N=2 scratch    lr=0.001 test   6.44% train   0.03%
+Toyota_Yaris_Coarse N=2 scratch    lr=0.003 test   6.85% train   0.02%
+Toyota_Yaris_Coarse N=3 pretrained lr=0.0003 test   7.88% train   0.04%
+Toyota_Yaris_Coarse N=3 pretrained lr=0.001 test   8.15% train   0.02%
+Toyota_Yaris_Coarse N=3 pretrained lr=0.003 test   9.33% train   0.02%
+Toyota_Yaris_Coarse N=3 scratch    lr=0.0003 test   4.92% train   0.29%
+Toyota_Yaris_Coarse N=3 scratch    lr=0.001 test   4.70% train   0.16%
+Toyota_Yaris_Coarse N=3 scratch    lr=0.003 test   4.65% train   0.09%
+Toyota_Yaris_Coarse N=5 pretrained lr=0.0003 test   5.35% train   0.06%
+Toyota_Yaris_Coarse N=5 pretrained lr=0.001 test   5.30% train   0.04%
+Toyota_Yaris_Coarse N=5 pretrained lr=0.003 test   5.03% train   0.04%
+Toyota_Yaris_Coarse N=5 scratch    lr=0.0003 test   2.25% train   0.56%
+Toyota_Yaris_Coarse N=5 scratch    lr=0.001 test   1.61% train   0.30%
+Toyota_Yaris_Coarse N=5 scratch    lr=0.003 test   1.35% train   0.12%

@@ -1,0 +1,10 @@
+{'2014_Chevy_Silverado': 7, 'ADAS_Small_Vehicle': 16, 'Toyota_Yaris_Coarse': 24} runs
+/home/user/claudecode/experiments/2026-12-23-crash-surrogate-transfer-poc/run.py:105: RuntimeWarning: invalid value encountered in multiply
+  gap = s * fine - 0.5 * a * dt ** 2 - car
+Toyota_Yaris_Coarse    N=0 | pretrained  11.14% OLC  3.74 g
+Toyota_Yaris_Coarse    N=1 | pretrained  13.03% OLC  4.55 g | scratch  45.53% OLC  4.89 g | interpolation   3.89% OLC  0.80 g
+Toyota_Yaris_Coarse    N=2 | pretrained   9.87% OLC  3.19 g | scratch   6.13% OLC  2.33 g | interpolation   2.14% OLC  0.59 g
+Toyota_Yaris_Coarse    N=3 | pretrained   7.88% OLC  2.85 g | scratch   4.92% OLC  2.64 g | interpolation   2.44% OLC  0.87 g
+Toyota_Yaris_Coarse    N=5 | pretrained   5.35% OLC  1.11 g | scratch   2.25% OLC  0.52 g | interpolation   1.09% OLC  0.28 g
+Toyota_Yaris_Coarse    N=8 | pretrained   1.02% OLC  0.40 g | scratch   1.05% OLC  0.52 g | interpolation   0.93% OLC  0.16 g
+seconds 144.1
