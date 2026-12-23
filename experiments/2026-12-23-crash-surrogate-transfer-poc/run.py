@@ -12,20 +12,27 @@ import numpy as np
 
 EXCLUDE = {"ADAS_Small_Vehicle|62", "Toyota_Yaris_Coarse|54", "Toyota_Yaris_Coarse|76"}
 VEH = ["2014_Chevy_Silverado", "ADAS_Small_Vehicle", "Toyota_Yaris_Coarse"]
-T = np.arange(0, 85) * 1e-3  # seconds after contact
+T = np.arange(0, 90) * 1e-3  # seconds after contact
 NS, DRAWS = [1, 2, 3, 5, 8], 10
+CACHE = {}
+METHODS = ("pretrained", "replay", "scratch", "interpolation")
 
 
 def load(path):
     z = np.load(path)
     d = {v: [] for v in VEH}
+    gap = {v: [] for v in VEH}  # distance to the wall when its force first stays above 2% of peak
+    for k in sorted({k.rsplit("|", 1)[0] for k in z.files}):
+        if k not in EXCLUDE:
+            f = np.abs(z[k + "|f"][:, 0])
+            on = np.convolve(f > 0.02 * f.max(), np.ones(5), "valid") == 5
+            gap[k.split("|")[0]].append(z[k + "|tw"][np.argmax(on)] * z[k + "|v"][0, 0])
     for k in sorted({k.rsplit("|", 1)[0] for k in z.files}):
         if k in EXCLUDE:
             continue
         t, v = z[k + "|t"], z[k + "|v"][:, 0]
         v0 = v[0]
-        i = int(np.argmax(v < 0.995 * v0))  # contact: 0.5% speed lost
-        tc = np.interp(-0.995, -v[i - 1:i + 1] / v0, t[i - 1:i + 1])
+        tc = np.median(gap[k.split("|")[0]]) / v0  # same start gap for every run of a vehicle
         assert tc + T[-1] <= t[-1] + 1e-9, k
         d[k.split("|")[0]].append((v0 / 1000.0, np.interp(T + tc, t, v) / v0))
     out = {}
@@ -127,7 +134,10 @@ def evaluate(data, target, cfg, ns=NS, draws=DRAWS):
     W = np.concatenate([np.full(len(data[v][0]), 1 / len(data[v][0])) for v in src])
     keys = jax.random.split(jax.random.PRNGKey(0), draws)
     p0 = jax.vmap(lambda k: init(k, 3))(keys)
-    pre = jax.jit(jax.vmap(lambda p: fit(p, S, G, U, W, cfg["lr_pre"], cfg["steps_pre"])))(p0)
+    key = (target, draws)
+    if key not in CACHE:
+        CACHE[key] = jax.jit(jax.vmap(lambda p: fit(p, S, G, U, W, cfg["lr_pre"], cfg["steps_pre"])))(p0)
+    pre = CACHE[key]
     pre = {"net": pre["net"], "emb": pre["emb"].at[:, 2].set(pre["emb"][:, :2].mean(1))}
     s, u = data[target]
     f = jax.jit(jax.vmap(pred, (0, None, None)))
@@ -140,7 +150,12 @@ def evaluate(data, target, cfg, ns=NS, draws=DRAWS):
                         for d in range(draws)])
         go = jax.jit(jax.vmap(lambda p, a, b, lr: fit(p, a, np.full(n, 2), b, np.ones(n), lr, cfg["steps"]),
                               (0, 0, 0, None)))
-        P = {"pretrained": f(go(pre, s[idx], u[idx], cfg["lr_ft"]), s, veh),
+        # replay: half of the training weight stays on the source vehicles, as Mistral does
+        rep = jax.jit(jax.vmap(lambda p, a, b, lr: fit(
+            p, jnp.concatenate([a, S]), jnp.concatenate([jnp.full(n, 2), G]), jnp.concatenate([b, U]),
+            jnp.concatenate([jnp.full(n, 1 / n), W / W.sum()]), lr, cfg["steps"]), (0, 0, 0, None)))
+        P = {"replay": f(rep(pre, s[idx], u[idx], cfg["lr_ft"]), s, veh),
+             "pretrained": f(go(pre, s[idx], u[idx], cfg["lr_ft"]), s, veh),
              "scratch": f(go(p0, s[idx], u[idx], cfg["lr_scratch"]), s, veh),
              "interpolation": [interp(s[i], u[i], s) for i in idx]}
         for m, up in P.items():
@@ -157,10 +172,10 @@ def table(rows):
     for tg in sorted({r["target"] for r in rows}):
         for n in sorted({r["n"] for r in rows}):
             line = f"{tg:22s} N={n}"
-            for m in ("pretrained", "scratch", "interpolation"):
+            for m in METHODS:
                 q = [r for r in rows if r["target"] == tg and r["n"] == n and r["method"] == m]
                 if q:
-                    line += f" | {m} {np.mean([r['err'] for r in q]):6.2f}% OLC {np.nanmean([r['olc'] for r in q]):5.2f} g"
+                    line += f" | {m} {np.mean([r['err'] for r in q]):6.2f}% (median {np.median([r['err'] for r in q]):.2f}) OLC {np.nanmean([r['olc'] for r in q]):5.2f} g"
             print(line, flush=True)
 
 
@@ -172,7 +187,7 @@ if __name__ == "__main__":
     if mode == "tune":  # Silverado only
         best, log = {}, []
         for steps in (500, 2000):
-            for lr in (3e-4, 1e-3, 3e-3, 1e-2):
+            for lr in (1e-4, 3e-4, 1e-3, 3e-3):
                 cfg = dict(lr_pre=3e-3, steps_pre=4000, steps=steps, lr_ft=lr, lr_scratch=lr)
                 rows = evaluate(data, VEH[0], cfg, ns=[2, 3], draws=5)
                 e = {m: float(np.mean([r["err"] for r in rows if r["method"] == m and r["n"]]))

@@ -1,6 +1,6 @@
 # crash-surrogate-transfer-poc
 
-Status: done
+Status: active
 Created: 2026-12-23
 
 Question: Mistral's Crashtral (arXiv 2612.04257) claims that a model trained on several
@@ -19,8 +19,8 @@ Excluded after inspecting the files, before modelling:
 - Yaris 76 km/h: stopped at 66 ms with a 5.5 times energy error.
 - Kept but flagged: 5 of 7 Silverado runs gain more than 10% energy.
 
-Target: whole vehicle forward velocity over the first 84 ms after contact, integrated to
-displacement (planned as 90 ms; the slowest Silverado run is too short for that).
+Target: whole vehicle forward velocity over the first 90 ms after contact, integrated to
+displacement.
 Speeds are taken from the files, not the folder names.
 
 Methods, all given the same N runs of the new vehicle and tested on its other runs:
@@ -39,34 +39,22 @@ Pass marks, each needed on both test vehicles:
 2. Data saving: pretrained reaches 4% error with at most half the runs scratch needs.
 3. Practical value: pretrained beats interpolation at N = 2 and at N = 3.
 
-## Result: all three pass marks missed
+## Amended plan (committed before the second run)
 
-Mean displacement error over 10 draws; every method had the same N runs.
+An independent check found a fault in the first run (kept in `first_run/`). Contact was taken as the
+moment speed fell by 0.5%, but the Silverado runs contain a 2 to 3% speed jump near contact, so its
+curves were misaligned by up to 10 ms. Changes:
 
-| Vehicle | N | Pretrained | Scratch | Interpolation |
-|---|---|---|---|---|
-| ADAS | 1 | 8.74% | 32.51% | 5.41% |
-| ADAS | 2 | 7.77% | 3.94% | 3.65% |
-| ADAS | 3 | 6.56% | 2.60% | 3.35% |
-| ADAS | 5 | 3.43% | 1.58% | 1.87% |
-| ADAS | 8 | 0.84% | 0.72% | 1.00% |
-| Yaris | 1 | 13.03% | 45.53% | 3.89% |
-| Yaris | 2 | 9.87% | 6.13% | 2.14% |
-| Yaris | 3 | 7.88% | 4.92% | 2.44% |
-| Yaris | 5 | 5.35% | 2.25% | 1.09% |
-| Yaris | 8 | 1.02% | 1.05% | 0.93% |
+- Contact is now start gap divided by impact speed. The gap is one distance per vehicle, the median
+  where the wall force first holds above 2% of its peak: 53, 21 and 89 mm. This was chosen by
+  comparing gap consistency, not model error.
+- The window is 89 ms after contact, the longest every run allows.
+- Learning rate grid moved down one step, because the first run chose its lowest value.
+- One extra method, **replay**: fine-tuning with half the training weight kept on the source vehicles,
+  closer to Mistral's recipe. Exploratory, outside the pass marks.
 
-With no runs of the new vehicle, the pretrained network is off by 16.54% (ADAS) and 11.14% (Yaris).
-
-- Pretraining helped only with a single run of the new vehicle, where interpolation was better still.
-  From two to five runs it did worse than starting from scratch.
-- 4% error: pretrained needed 5 runs (ADAS) and 8 (Yaris); scratch needed 2 and 5.
-- `sensitivity.py` (exploratory, after the result) tried three learning rates. None reversed this.
-
-What this does not show: anything about Crashtral's own accuracy. Two source vehicles, one varying
-input and a network with about 9,500 weights are far below its 8 vehicles, 40,000 runs and 29 million
-to 1.5 billion parameters. The paper itself reports that sharing one model across vehicles hurts at its
-smallest size. With only speed varying, the problem also suits interpolation.
+Unchanged: vehicles, exclusions, draws, N values, main error and all three pass marks.
+Occupant load criterion (OLC) error is also reported.
 
 ## Run it
 
