@@ -1,0 +1,197 @@
+{
+"pretrain_fit": 0.2709326232334252,
+"rows": [
+{
+"target": "ADAS_Small_Vehicle",
+"n": 1,
+"method": "pretrained",
+"lr": 0.0003,
+"test": 8.743168856069714,
+"train": 0.006715469107407969
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 1,
+"method": "pretrained",
+"lr": 0.001,
+"test": 7.872317825915171,
+"train": 0.005369028217532312
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 1,
+"method": "pretrained",
+"lr": 0.003,
+"test": 14.597947057121086,
+"train": 0.00501873827630601
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 1,
+"method": "scratch",
+"lr": 0.0003,
+"test": 32.50988927216367,
+"train": 0.02650684689711367
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 1,
+"method": "scratch",
+"lr": 0.001,
+"test": 32.177994985646826,
+"train": 0.011775425734577457
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 1,
+"method": "scratch",
+"lr": 0.003,
+"test": 30.15830583858625,
+"train": 0.0073403208838728985
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 2,
+"method": "pretrained",
+"lr": 0.0003,
+"test": 7.771588479048108,
+"train": 0.010448656012882435
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 2,
+"method": "pretrained",
+"lr": 0.001,
+"test": 7.574629113379319,
+"train": 0.007617371787204084
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 2,
+"method": "pretrained",
+"lr": 0.003,
+"test": 5.128323391947463,
+"train": 0.00722685903566968
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 2,
+"method": "scratch",
+"lr": 0.0003,
+"test": 3.939280413463345,
+"train": 0.07624681913723023
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 2,
+"method": "scratch",
+"lr": 0.001,
+"test": 3.6744971157415973,
+"train": 0.022455876343631033
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 2,
+"method": "scratch",
+"lr": 0.003,
+"test": 3.4107128021765853,
+"train": 0.012525912148439086
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 3,
+"method": "pretrained",
+"lr": 0.0003,
+"test": 6.560636888120662,
+"train": 0.01749914878777495
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 3,
+"method": "pretrained",
+"lr": 0.001,
+"test": 6.111423694411999,
+"train": 0.010428892930051765
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 3,
+"method": "pretrained",
+"lr": 0.003,
+"test": 4.141672286788342,
+"train": 0.010150305541848877
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 3,
+"method": "scratch",
+"lr": 0.0003,
+"test": 2.596504284689543,
+"train": 0.391490655616899
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 3,
+"method": "scratch",
+"lr": 0.001,
+"test": 2.0726958691336383,
+"train": 0.12311933450563603
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 3,
+"method": "scratch",
+"lr": 0.003,
+"test": 2.238075056326259,
+"train": 0.044930835322414944
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 5,
+"method": "pretrained",
+"lr": 0.0003,
+"test": 3.434930882331186,
+"train": 0.10076412939674369
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 5,
+"method": "pretrained",
+"lr": 0.001,
+"test": 3.036466649016346,
+"train": 0.06560782203725188
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 5,
+"method": "pretrained",
+"lr": 0.003,
+"test": 2.5051438475578784,
+"train": 0.07105943080787834
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 5,
+"method": "scratch",
+"lr": 0.0003,
+"test": 1.5799804990382829,
+"train": 0.420626174627201
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 5,
+"method": "scratch",
+"lr": 0.001,
+"test": 0.9525028726728584,
+"train": 0.22046580942044977
+},
+{
+"target": "ADAS_Small_Vehicle",
+"n": 5,
+"method": "scratch",
+"lr": 0.003,
+"test": 0.8544692303512973,
+"train": 0.1682051027937308
+}
+]
+}

@@ -1,6 +1,6 @@
 """Pretraining on other vehicles versus scratch versus interpolation.
 
-Usage: python run.py tune|test <raw.npz from extract.py> <output .json>
+Usage: python run.py tune|ADAS_Small_Vehicle|Toyota_Yaris_Coarse <raw.npz from extract.py> <output .json>
 """
 import json
 import sys
@@ -12,7 +12,7 @@ import numpy as np
 
 EXCLUDE = {"ADAS_Small_Vehicle|62", "Toyota_Yaris_Coarse|54", "Toyota_Yaris_Coarse|76"}
 VEH = ["2014_Chevy_Silverado", "ADAS_Small_Vehicle", "Toyota_Yaris_Coarse"]
-T = np.arange(0, 91) * 1e-3  # seconds after contact
+T = np.arange(0, 85) * 1e-3  # seconds after contact
 NS, DRAWS = [1, 2, 3, 5, 8], 10
 
 
@@ -191,7 +191,7 @@ if __name__ == "__main__":
         print("chosen", cfg)
     else:
         cfg = json.load(open("tuning.json"))["cfg"]
-        rows = sum((evaluate(data, v, cfg) for v in VEH[1:]), [])
+        rows = evaluate(data, mode, cfg)
         table(rows)
         with open(out, "w") as fh:
             fh.write("[\n" + ",\n".join(json.dumps(r) for r in rows) + "\n]\n")
